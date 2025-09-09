@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import YouTubeEmbed from './YouTubeEmbed';
 import FacebookEmbed from './FacebookEmbed';
 import { StreamSource } from '../../types';

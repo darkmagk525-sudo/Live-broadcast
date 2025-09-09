@@ -1,4 +1,4 @@
-import { Payment, SubscriptionPlan } from '../types';
+// Types imported but not used removed to satisfy eslint no-unused-vars
 import SHA256 from 'crypto-js/sha256';
 
 export interface PaymentRequest {
@@ -283,7 +283,7 @@ export class PaymentService {
     try {
       // This would typically check with the payment gateway
       // For now, we'll simulate a successful verification
-      return true;
+      return Promise.resolve(true);
     } catch (error) {
       return false;
     }

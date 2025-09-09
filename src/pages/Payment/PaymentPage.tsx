@@ -14,7 +14,6 @@ const PaymentPage: React.FC = () => {
   
   const [plan, setPlan] = useState<SubscriptionPlan | null>(null);
   const [selectedPaymentMethod, setSelectedPaymentMethod] = useState<string>('');
-  const [loading, setLoading] = useState(false);
   const [processing, setProcessing] = useState(false);
   const [walletPhone, setWalletPhone] = useState('');
 
